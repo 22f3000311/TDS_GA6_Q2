@@ -13897,3 +13897,10 @@
 2026-12-17 16:23:07 no chart open
 2026-12-17 15:22:26 [aws] polling /night-chart-status every 30s for 540s
 2026-12-17 15:22:26 EVENT [info] started: Watcher started on aws: checking every 30s
+2026-12-17 15:22:27 rebase conflict; will retry on next commit
+2026-12-17 15:22:29 no chart open
+2026-12-17 15:23:00 no chart open
+2026-12-17 15:23:31 no chart open
+2026-12-17 15:24:02 no chart open
+2026-12-17 15:25:53 [aws] polling /night-chart-status every 30s for 540s
+2026-12-17 15:25:53 EVENT [info] started: Watcher started on aws: checking every 30s
