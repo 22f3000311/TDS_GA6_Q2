@@ -1,0 +1,218 @@
+[
+ {
+  "id": "1797133941836-aws",
+  "t": "2026-12-13T03:52:21Z",
+  "host": "aws",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on aws: checking every 30s"
+ },
+ {
+  "id": "1797206669531-actions",
+  "t": "2026-12-14T00:04:29Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
+ },
+ {
+  "id": "1797206822856-actions",
+  "t": "2026-12-14T00:07:02Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
+ },
+ {
+  "id": "1797335823742-aws",
+  "t": "2026-12-15T11:57:03Z",
+  "host": "aws",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on aws: checking every 30s"
+ },
+ {
+  "id": "1797458500662-actions",
+  "t": "2026-12-16T22:01:40Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
+ },
+ {
+  "id": "1797458504470-actions",
+  "t": "2026-12-16T22:01:44Z",
+  "host": "actions",
+  "level": "success",
+  "kind": "chart_open",
+  "text": "Chart is OPEN \u2014 actions watcher is extracting and submitting now"
+ },
+ {
+  "id": "1797458531381-actions",
+  "t": "2026-12-16T22:02:11Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797458705791-actions",
+  "t": "2026-12-16T22:05:05Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 2/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797458763992-actions",
+  "t": "2026-12-16T22:06:03Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 3/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797458821568-actions",
+  "t": "2026-12-16T22:07:01Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 4/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797458879239-actions",
+  "t": "2026-12-16T22:07:59Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 5/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797459053285-actions",
+  "t": "2026-12-16T22:10:53Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 6/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797459109118-actions",
+  "t": "2026-12-16T22:11:49Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 7/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797459170770-actions",
+  "t": "2026-12-16T22:12:50Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 8/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797459203341-actions",
+  "t": "2026-12-16T22:13:23Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_cap",
+  "text": "All 8 attempts used while the chart was open; still watching"
+ },
+ {
+  "id": "1797462817751-actions",
+  "t": "2026-12-16T23:13:37Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_cap",
+  "text": "All 8 attempts used while the chart was open; still watching"
+ },
+ {
+  "id": "1797466436293-actions",
+  "t": "2026-12-17T00:13:56Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_cap",
+  "text": "All 8 attempts used while the chart was open; still watching"
+ },
+ {
+  "id": "1797469667780-aws",
+  "t": "2026-12-17T01:07:47Z",
+  "host": "aws",
+  "level": "error",
+  "kind": "status_error",
+  "text": "3 status checks in a row failed (RuntimeError: status HTTP 500)"
+ },
+ {
+  "id": "1797469886089-aws",
+  "t": "2026-12-17T01:11:26Z",
+  "host": "aws",
+  "level": "info",
+  "kind": "status_ok",
+  "text": "GA6 status checks are working again"
+ },
+ {
+  "id": "1797471176054-actions",
+  "t": "2026-12-17T01:32:56Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
+ },
+ {
+  "id": "1797475980490-aws",
+  "t": "2026-12-17T02:53:00Z",
+  "host": "aws",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on aws: checking every 30s"
+ },
+ {
+  "id": "1797477211586-aws",
+  "t": "2026-12-17T03:13:31Z",
+  "host": "aws",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on aws: checking every 30s"
+ },
+ {
+  "id": "1797479461487-aws",
+  "t": "2026-12-17T03:51:01Z",
+  "host": "aws",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on aws: checking every 30s"
+ },
+ {
+  "id": "1797479760386-aws",
+  "t": "2026-12-17T03:56:00Z",
+  "host": "aws",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on aws: checking every 30s"
+ },
+ {
+  "id": "1797488431311-actions",
+  "t": "2026-12-17T06:20:31Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
+ },
+ {
+  "id": "1797488795540-actions",
+  "t": "2026-12-17T06:26:35Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
+ },
+ {
+  "id": "1797520946147-aws",
+  "t": "2026-12-17T15:22:26Z",
+  "host": "aws",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on aws: checking every 30s"
+ }
+]
