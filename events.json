@@ -254,5 +254,13 @@
   "level": "error",
   "kind": "attempt_failed",
   "text": "Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='eefcbb3d9b83d0c5214ac985', dates=0)"
+ },
+ {
+  "id": "1797575881404-aws",
+  "t": "2026-12-18T06:38:01Z",
+  "host": "aws",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on aws: checking every 30s"
  }
 ]
