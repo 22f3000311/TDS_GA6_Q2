@@ -14477,3 +14477,8 @@
 2026-12-18 02:07:39 extraction incomplete (assignment='eefcbb3d9b83d0c5214ac985', 0/12 dates); trying LLM fallback
 2026-12-18 02:07:39 attempt failed: RuntimeError could not extract assignment/values (assignment='eefcbb3d9b83d0c5214ac985', dates=0)
 2026-12-18 02:07:39 EVENT [error] attempt_failed: Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='eefcbb3d9b83d0c5214ac985', dates=0)
+2026-12-18 02:08:13 chart window closed after 1 attempt(s); resetting for the next window
+2026-12-18 02:08:13 no chart open
+2026-12-18 02:08:43 no chart open
+2026-12-18 02:09:13 no chart open
+2026-12-18 02:09:42 no chart open
