@@ -262,5 +262,13 @@
   "level": "info",
   "kind": "started",
   "text": "Watcher started on aws: checking every 30s"
+ },
+ {
+  "id": "1797619091416-aws",
+  "t": "2026-12-18T18:38:11Z",
+  "host": "aws",
+  "level": "warn",
+  "kind": "stopped",
+  "text": "Watcher on aws reached the end of its window and stopped"
  }
 ]

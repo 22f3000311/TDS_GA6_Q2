@@ -15919,3 +15919,10 @@
 2026-12-18 18:34:01 no chart open
 2026-12-18 18:34:32 no chart open
 2026-12-18 18:35:03 no chart open
+2026-12-18 18:35:37 no chart open
+2026-12-18 18:36:08 no chart open
+2026-12-18 18:36:39 no chart open
+2026-12-18 18:37:10 no chart open
+2026-12-18 18:37:41 no chart open
+2026-12-18 18:38:11 poll window ended
+2026-12-18 18:38:11 EVENT [warn] stopped: Watcher on aws reached the end of its window and stopped
