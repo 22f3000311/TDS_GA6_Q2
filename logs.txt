@@ -16277,3 +16277,9 @@
 2026-12-19 21:28:23 no chart open
 2026-12-19 21:28:54 no chart open
 2026-12-19 21:29:25 no chart open
+2026-12-19 21:29:58 no chart open
+2026-12-19 21:30:29 no chart open
+2026-12-19 21:31:00 no chart open
+2026-12-19 21:31:31 no chart open
+2026-12-19 21:32:02 chart is OPEN (best so far 0, attempt 1/8)
+2026-12-19 21:32:02 EVENT [success] chart_open: Chart is OPEN — aws watcher is extracting and submitting now
