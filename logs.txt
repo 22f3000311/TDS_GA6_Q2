@@ -16283,3 +16283,21 @@
 2026-12-19 21:31:31 no chart open
 2026-12-19 21:32:02 chart is OPEN (best so far 0, attempt 1/8)
 2026-12-19 21:32:02 EVENT [success] chart_open: Chart is OPEN — aws watcher is extracting and submitting now
+2026-12-20 03:36:43 saved page dump 20261220-033643 on this server
+2026-12-20 03:36:44 digit images: 12; tesseract read 0, claude read 0
+2026-12-20 03:36:44 D01: no reading fits bucket 11.0: []
+2026-12-20 03:36:44 D02: no reading fits bucket 7.0: []
+2026-12-20 03:36:44 D03: no reading fits bucket 15.0: []
+2026-12-20 03:36:44 D04: no reading fits bucket 4.0: []
+2026-12-20 03:36:44 D05: no reading fits bucket 15.0: []
+2026-12-20 03:36:44 D06: no reading fits bucket 12.0: []
+2026-12-20 03:36:44 D07: no reading fits bucket 6.0: []
+2026-12-20 03:36:44 D08: no reading fits bucket 19.0: []
+2026-12-20 03:36:44 D09: no reading fits bucket 19.0: []
+2026-12-20 03:36:44 D10: no reading fits bucket 20.0: []
+2026-12-20 03:36:44 D11: no reading fits bucket 16.0: []
+2026-12-20 03:36:44 D12: no reading fits bucket 6.0: []
+2026-12-20 03:36:44 direct extraction: data=0, tooltip=0, script=0, text=0 -> data
+2026-12-20 03:36:44 extraction incomplete (assignment='00b367c89ed26c2b27b76f46', 0/12 dates); trying LLM fallback
+2026-12-20 03:36:44 attempt failed: RuntimeError could not extract assignment/values (assignment='00b367c89ed26c2b27b76f46', dates=0)
+2026-12-20 03:36:44 EVENT [error] attempt_failed: Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='00b367c89ed26c2b27b76f46', dates=0)

@@ -294,5 +294,13 @@
   "level": "success",
   "kind": "chart_open",
   "text": "Chart is OPEN \u2014 aws watcher is extracting and submitting now"
+ },
+ {
+  "id": "1797737804210-aws",
+  "t": "2026-12-20T03:36:44Z",
+  "host": "aws",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='00b367c89ed26c2b27b76f46', dates=0)"
  }
 ]
